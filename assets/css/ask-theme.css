@@ -541,3 +541,13 @@ html body #nav.site-main-nav button.lb[data-mobile="tabs"] .lb-ico{ font-size: 1
 }
 html body #nav.site-main-nav button.lb[data-mobile="tabs"]{ width: 34px !important; height: 34px !important; padding: 0 !important; border-radius: 50% !important; }
 @media (max-width: 40rem){ html body #nav.site-main-nav button.lb[data-mobile="tabs"]{ width: 26px !important; height: 26px !important; } }
+
+/* Arabic firm name beside logo (replaces signature image) */
+html body .site-main-firmname{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;line-height:1.15;direction:rtl;text-align:right;white-space:nowrap}
+html body .site-main-firmname .fn-ar{font-family:'Noto Kufi Arabic',sans-serif;font-weight:800;font-size:1.25rem;color:#fff;text-shadow:0 0 12px rgba(224,192,120,.35)}
+html body .site-main-firmname .fn-sub{font-family:'Noto Kufi Arabic',sans-serif;font-weight:600;font-size:.78rem;color:#E0C078;margin-top:4px}
+html body .footer-firmname{align-items:center;text-align:center;margin-top:10px}
+html body .footer-firmname .fn-ar{font-size:1.5rem}html body .footer-firmname .fn-sub{font-size:.95rem}
+html body .footer-brand-logo{height:4.5rem!important;width:auto;border-radius:10px}
+@media(max-width:760px){html body .site-main-firmname .fn-ar{font-size:1rem}html body .site-main-firmname .fn-sub{font-size:.62rem}}
+@media(max-width:380px){html body .site-main-firmname .fn-sub{display:none}}

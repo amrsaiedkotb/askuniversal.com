@@ -149,8 +149,8 @@
     nav.classList.add('site-main-nav');
     nav.innerHTML = [
       '<a class="site-main-logo" href="index.html" aria-label="ASK home">',
-      '  <img class="site-main-logo-image" src="assets/media/logo-ask-younis.png?v=2" alt="ASK Younis — Legal Advisors and Law Firm">',
-      '  <img class="site-main-signature" src="assets/media/ask-partners-signature.webp" alt="عمرو سعيد قطب — علاء كمال يونس · مستشارون ومحامون ومحكمون">',
+      '  <img class="site-main-logo-image" src="assets/media/logo-ask-younis-3d.png" alt="ask younis — Legal Advisors &amp; Law Firm">',
+      '  <span class="site-main-firmname"><span class="fn-ar">مؤسسة يونس وقطب</span><span class="fn-sub">للمحاماة والاستشارات القانونية</span></span>',
       '</a>',
       '<ul class="nav-links">',
       navItems.map(function(item){ return publicNavItem(item, activeKey); }).join(''),
@@ -234,8 +234,8 @@
       '<div class="footer-wrap">',
 
       '  <div class="footer-brand">',
-      '    <span class="footer-brand-name"><img class="footer-brand-logo" src="assets/media/logo-ask-new.png" alt="ASK"></span>',
-      '    <img class="footer-signature" src="assets/media/ask-partners-signature.webp" alt="عمرو سعيد قطب — علاء كمال يونس · مستشارون ومحامون ومحكمون / Amr Saied Kotb — Alaa Kamal Younes · Legal Advisors, Attorneys &amp; Arbitrators" width="1200" loading="lazy">',
+      '    <span class="footer-brand-name"><img class="footer-brand-logo" src="assets/media/logo-ask-younis-3d.png" alt="ask younis"></span>',
+      '    <span class="site-main-firmname footer-firmname"><span class="fn-ar">مؤسسة يونس وقطب</span><span class="fn-sub">للمحاماة والاستشارات القانونية</span></span>',
       '  </div>',
 
       '  <ul class="footer-links">',
