@@ -143,7 +143,7 @@ html body .team-photos{
 /* Small ASK logo inside gallery captions must stay text-sized */
 html body .gallery-item img.inline-brand-logo{
   width: auto !important;
-  height: 1em !important;
+  height: 1.6em !important;
   max-width: none;
   object-fit: contain;
   filter: none !important;
@@ -553,3 +553,6 @@ html body .footer-brand-logo{height:4.5rem!important;width:auto;border-radius:10
 @media(max-width:380px){html body .site-main-firmname .fn-sub{display:none}}
 html body #nav.site-main-nav .site-main-logo-image{border-radius:0!important;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
 html body .footer-brand-logo{border-radius:0!important}
+
+/* new ASK Younis inline logo: two-line mark needs more height */
+html body img.inline-brand-logo{height:2.2em;vertical-align:middle;margin:0 .1em}
