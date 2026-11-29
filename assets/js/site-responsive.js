@@ -444,7 +444,7 @@
     renderPageBackground();
     renderPublicFooter();
     renderFloatingWhatsApp();
-    initPageZoom();
+    try{ localStorage.removeItem("ask-page-zoom"); }catch(e){} /* custom text-only zoom disabled: browser zoom now scales the whole page */
 
     if(window.setLang === defaultSetLang){
       window.setLang(getPreferredLanguage());
