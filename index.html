@@ -884,9 +884,9 @@ a.partner-photo-name{text-decoration:none;}
     <div class="cp-rule"></div>
     <p class="cp-body"><span class="ar">أكثر من خمسين عاماً في ساحات القضاء المصري، مقيداً للمرافعة أمام محكمة النقض والمحكمة الإدارية العليا والمحكمة الدستورية العليا؛ مستشاراً قانونياً لكبرى الكيانات الاقتصادية، وخبيراً اختارته الدولة لتقييم شركات قطاع الأعمال العام، وصوتاً رصيناً في قضايا الأسرة والجنسية والرأي العام. وباتحادنا، صار المستشار كمال يونس شريكاً وممثلاً لمؤسستنا في التزامها بالمبادئ العشرة للميثاق العالمي للأمم المتحدة، في حقوق الإنسان والعمل والبيئة ومكافحة الفساد.</span><span class="en">More than fifty years before the Egyptian courts, admitted before the Court of Cassation, the Supreme Administrative Court and the Supreme Constitutional Court; legal counsel to major economic entities, an expert chosen by the State to value public business sector companies, and a measured voice on family, nationality and public matters. Through our union, Counsellor Kamal Younis has become a partner and representative of our firm in its commitment to the Ten Principles of the UN Global Compact: human rights, labour, environment and anti-corruption.</span></p>
     <div class="cp-logos">
-      <a class="cp-l cp-ws" href="un-global-compact.html" aria-label="UN Global Compact"><img src="assets/media/ungc/we-support-white.jpg" alt="We Support the UN Global Compact" loading="lazy"></a>
-      <a class="cp-l cp-sdg" href="un-global-compact.html" aria-label="Sustainable Development Goals"><img src="assets/media/ungc/sdg-global-goals.jpg" alt="Sustainable Development Goals" loading="lazy"></a>
-      <a class="cp-l cp-an" href="un-global-compact.html" aria-label="ActNow"><img src="assets/media/ungc/actnow.jpg" alt="A World in Support of ActNow" loading="lazy"></a>
+      <a class="cp-l cp-ws" href="un-global-compact.html" aria-label="UN Global Compact"><img src="assets/media/ungc/sq-we-support.png" alt="We Support the UN Global Compact" loading="lazy"></a>
+      <a class="cp-l cp-sdg" href="un-global-compact.html" aria-label="Sustainable Development Goals"><img src="assets/media/ungc/sq-sdg.png" alt="Sustainable Development Goals" loading="lazy"></a>
+      <a class="cp-l cp-an" href="un-global-compact.html" aria-label="ActNow"><img src="assets/media/ungc/sq-actnow.png" alt="A World in Support of ActNow" loading="lazy"></a>
     </div>
     <a class="cp-btn" href="kamal-younis.html"><span class="ar">السيرة الكاملة</span><span class="en">Full Profile</span></a>
   </div>
@@ -898,10 +898,11 @@ html body .chair-pre .cp-tag{font:700 15px 'Noto Kufi Arabic',sans-serif;color:#
 html body .chair-pre .cp-lead,html body .chair-pre .cp-lead span{font-family:'Amiri','Noto Kufi Arabic',serif!important;font-weight:700!important;font-size:clamp(24px,2.8vw,36px)!important;line-height:1.85!important;color:#fff!important;margin:0;text-shadow:0 4px 24px rgba(0,0,0,.6)}
 .cp-rule{width:110px;height:2px;margin:30px auto;background:linear-gradient(90deg,transparent,#C8A45D,transparent)}
 html body .chair-pre .cp-body,html body .chair-pre .cp-body span{font-family:'IBM Plex Sans Arabic',sans-serif!important;font-size:18px!important;line-height:2.1!important;color:#DDE1E8!important;margin:0 auto 30px;max-width:820px;text-align:justify;text-align-last:center}
-.cp-logos{display:flex;justify-content:center;align-items:stretch;gap:14px;margin:6px 0 34px;flex-wrap:nowrap}
-.cp-l{display:block;line-height:0;border-radius:4px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.45);border-top:3px solid #C8A45D;padding:0!important;background:none!important}
-.cp-l img{height:200px;width:auto;max-width:none;display:block;object-fit:cover}
-@media(max-width:900px){.cp-logos{flex-wrap:wrap;gap:10px}.cp-l img{height:110px}.cp-sdg{order:-1;flex-basis:100%}.cp-sdg img{width:100%;height:auto}}
+.cp-logos{display:grid;grid-template-columns:repeat(3,minmax(0,220px));justify-content:center;gap:36px;margin:10px 0 36px}
+.cp-l{display:block;line-height:0;background:none!important;border:0!important;box-shadow:none!important;padding:0!important}
+.cp-l img{width:100%;aspect-ratio:1/1;height:auto;object-fit:contain;display:block;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5));transition:transform .3s}
+.cp-l:hover img{transform:scale(1.05)}
+@media(max-width:700px){.cp-logos{grid-template-columns:repeat(3,1fr);gap:12px}.cp-sdg{order:0}}
 .cp-in{max-width:1100px!important}
 .cp-head{display:grid;grid-template-columns:300px 1fr;gap:44px;align-items:center;text-align:right}
 .cp-photo{display:block}
