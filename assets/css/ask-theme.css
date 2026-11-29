@@ -551,3 +551,5 @@ html body .footer-firmname .fn-ar{font-size:1.5rem}html body .footer-firmname .f
 html body .footer-brand-logo{height:4.5rem!important;width:auto;border-radius:10px}
 @media(max-width:760px){html body .site-main-firmname .fn-ar{font-size:1rem}html body .site-main-firmname .fn-sub{font-size:.62rem}}
 @media(max-width:380px){html body .site-main-firmname .fn-sub{display:none}}
+html body #nav.site-main-nav .site-main-logo-image{border-radius:0!important;filter:drop-shadow(0 2px 6px rgba(0,0,0,.45))}
+html body .footer-brand-logo{border-radius:0!important}
