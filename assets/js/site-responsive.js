@@ -11,19 +11,19 @@
   function getPublicPageKey(){
     var path = window.location.pathname;
     var parts = path.split('/').filter(Boolean);
-    var page = (parts[parts.length - 1] || 'index.html').toLowerCase();
+    var page = (parts[parts.length - 1] || 'index.html').toLowerCase().replace(/\.html$/, '');
     var isInServicesFolder = parts.indexOf('services') !== -1;
 
     var routes = {
-      'home':        ['index.html', ''],
-      'about':       ['who-we-are.html'],
-      'library':     ['legal-library.html'],
-      'magazine':    ['magazine.html'],
-      'academy':     ['law-academy.html'],
-      'elitigation': ['e-litigation.html'],
-      'methodology': ['our-methodology.html'],
-      'ungc':        ['un-global-compact.html'],
-      'contact':     ['contact-us.html', 'contact-success.html']
+      'home':        ['index', ''],
+      'about':       ['who-we-are'],
+      'library':     ['legal-library'],
+      'magazine':    ['magazine'],
+      'academy':     ['law-academy'],
+      'elitigation': ['e-litigation'],
+      'methodology': ['our-methodology'],
+      'ungc':        ['un-global-compact'],
+      'contact':     ['contact-us', 'contact-success']
     };
 
     for (var key in routes) {
@@ -33,7 +33,7 @@
     // Specialized matching for the Services section and its sub-pages
     if (
       isInServicesFolder || 
-      page === 'services.html' || 
+      
       page === 'services' || 
       /^services?(-.*)?(\.html)?$/.test(page)
     ) {
@@ -135,20 +135,20 @@
     var menu = document.getElementById('mobile-menu') || document.querySelector('.mobile-menu');
     var activeKey = getPublicPageKey();
     var navItems = [
-      { href: 'index.html', key: 'home', ar: 'الرئيسية', en: 'Home', mobileEn: 'Home' },
-      { href: 'who-we-are.html', key: 'about', ar: 'من نحن', en: 'Who We Are', mobileEn: 'Who We Are' },
-      { href: 'services.html', key: 'services', ar: 'الخدمات', en: 'Services', mobileEn: 'Services' },
-      { href: 'legal-library.html', key: 'library', ar: 'المكتبة القانونية', en: 'Legal Library', mobileEn: 'Legal Library' },
-      { href: 'magazine.html', key: 'magazine', ar: 'المجلة', en: 'Legal Magazine', mobileEn: 'Legal Magazine' },
-      { href: 'law-academy.html', key: 'academy', ar: 'أكاديمية الحقوق', en: 'Law Academy', mobileEn: 'Law Academy' },
-      { href: 'e-litigation.html', key: 'elitigation', ar: 'التقاضي الإلكتروني', en: 'E-Litigation', mobileEn: 'E-Litigation' },
-      { href: 'un-global-compact.html', key: 'ungc', ar: 'الميثاق العالمي', en: 'UN Global Compact', mobileEn: 'UN Global Compact' },
-      { href: 'contact-us.html', key: 'contact', ar: 'تواصل', en: 'Contact', mobileEn: 'Contact' }
+      { href: '/', key: 'home', ar: 'الرئيسية', en: 'Home', mobileEn: 'Home' },
+      { href: 'who-we-are', key: 'about', ar: 'من نحن', en: 'Who We Are', mobileEn: 'Who We Are' },
+      { href: 'services', key: 'services', ar: 'الخدمات', en: 'Services', mobileEn: 'Services' },
+      { href: 'legal-library', key: 'library', ar: 'المكتبة القانونية', en: 'Legal Library', mobileEn: 'Legal Library' },
+      { href: 'magazine', key: 'magazine', ar: 'المجلة', en: 'Legal Magazine', mobileEn: 'Legal Magazine' },
+      { href: 'law-academy', key: 'academy', ar: 'أكاديمية الحقوق', en: 'Law Academy', mobileEn: 'Law Academy' },
+      { href: 'e-litigation', key: 'elitigation', ar: 'التقاضي الإلكتروني', en: 'E-Litigation', mobileEn: 'E-Litigation' },
+      { href: 'un-global-compact', key: 'ungc', ar: 'الميثاق العالمي', en: 'UN Global Compact', mobileEn: 'UN Global Compact' },
+      { href: 'contact-us', key: 'contact', ar: 'تواصل', en: 'Contact', mobileEn: 'Contact' }
     ];
 
     nav.classList.add('site-main-nav');
     nav.innerHTML = [
-      '<a class="site-main-logo" href="index.html" aria-label="ASK home">',
+      '<a class="site-main-logo" href="/" aria-label="ASK home">',
       '  <img class="site-main-logo-image" src="assets/media/logo-ask-younis-3d-t.png" alt="ask younis — Legal Advisors &amp; Law Firm">',
       '  <span class="site-main-firmname"><span class="fn-ar">مؤسسة يونس وقطب</span><span class="fn-sub">للمحاماة والاستشارات القانونية</span></span>',
       '</a>',
@@ -170,7 +170,7 @@
       if(window.history.length > 1){
         window.history.back();
       } else {
-        window.location.assign('index.html');
+        window.location.assign('/');
       }
     });
 
@@ -183,7 +183,7 @@
     menu.className = 'mobile-menu site-main-nav-menu';
     menu.innerHTML = [
       navItems.map(function(item){ return publicMenuItem(item, activeKey); }).join(''),
-      '<a href="contact-us.html" class="mob-cta" onclick="closeMM()"><span class="ar">ابدأ الآن</span><span class="en">Get in Touch</span></a>'
+      '<a href="contact-us" class="mob-cta" onclick="closeMM()"><span class="ar">ابدأ الآن</span><span class="en">Get in Touch</span></a>'
     ].join('');
 
     syncLanguageButtons();
@@ -196,14 +196,14 @@
     }
 
     var navItems = [
-      { href: 'who-we-are.html', ar: 'من نحن', en: 'About' },
-      { href: 'services.html', ar: 'الخدمات', en: 'Services' },
-      { href: 'legal-library.html', ar: 'المكتبة', en: 'Library' },
-      { href: 'magazine.html', ar: 'المجلة', en: 'Legal Magazine' },
-      { href: 'law-academy.html', ar: 'الأكاديمية', en: 'Academy' },
-      { href: 'e-litigation.html', ar: 'التقاضي الإلكتروني', en: 'E-Litigation' },
-      { href: 'un-global-compact.html', ar: 'الميثاق العالمي', en: 'UN Global Compact' },
-      { href: 'contact-us.html', ar: 'تواصل', en: 'Contact' }
+      { href: 'who-we-are', ar: 'من نحن', en: 'About' },
+      { href: 'services', ar: 'الخدمات', en: 'Services' },
+      { href: 'legal-library', ar: 'المكتبة', en: 'Library' },
+      { href: 'magazine', ar: 'المجلة', en: 'Legal Magazine' },
+      { href: 'law-academy', ar: 'الأكاديمية', en: 'Academy' },
+      { href: 'e-litigation', ar: 'التقاضي الإلكتروني', en: 'E-Litigation' },
+      { href: 'un-global-compact', ar: 'الميثاق العالمي', en: 'UN Global Compact' },
+      { href: 'contact-us', ar: 'تواصل', en: 'Contact' }
     ];
 
     // Pages that already show a full contact/social block of their own
