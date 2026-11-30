@@ -150,7 +150,6 @@
     nav.innerHTML = [
       '<a class="site-main-logo" href="/" aria-label="ASK home">',
       '  <img class="site-main-logo-image" src="assets/media/logo-ask-younis-3d-t.png" alt="ask younis — Legal Advisors &amp; Law Firm">',
-      '  <span class="site-main-firmname"><span class="fn-ar">مؤسسة يونس وقطب</span><span class="fn-sub">للمحاماة والاستشارات القانونية</span></span>',
       '</a>',
       '<ul class="nav-links">',
       navItems.map(function(item){ return publicNavItem(item, activeKey); }).join(''),
@@ -235,7 +234,6 @@
 
       '  <div class="footer-brand">',
       '    <span class="footer-brand-name"><img class="footer-brand-logo" src="assets/media/logo-ask-younis-3d-t.png" alt="ask younis"></span>',
-      '    <span class="site-main-firmname footer-firmname"><span class="fn-ar">مؤسسة يونس وقطب</span><span class="fn-sub">للمحاماة والاستشارات القانونية</span></span>',
       '  </div>',
 
       '  <ul class="footer-links">',
