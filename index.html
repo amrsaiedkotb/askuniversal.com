@@ -1369,6 +1369,31 @@ html body .chair-pre .cp-body,html body .chair-pre .cp-body span{font-family:'IB
 </div>
 
 
+<!-- CLIENTS -->
+<section class="clients" id="clients" dir="ltr" aria-labelledby="clients-title">
+<style>
+.clients{padding:90px 6vw;background:var(--black-mid);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.clients .cl-in{max-width:1180px;margin:0 auto;text-align:center}
+.clients .cl-sub{color:var(--white-faint);max-width:720px;margin:14px auto 42px;line-height:1.8}
+.cl-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cl-t{min-height:110px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:18px 14px;border:1px solid var(--border);border-radius:10px;background:var(--black);transition:border-color .25s,transform .25s}
+.cl-t:hover{border-color:var(--border-gold);transform:translateY(-2px)}
+.cl-t img{max-width:78%;max-height:54px;object-fit:contain;filter:grayscale(1) brightness(1.6);opacity:.85;transition:filter .25s,opacity .25s}
+.cl-t:hover img{filter:none;opacity:1}
+.cl-n{font-weight:700;letter-spacing:.06em;color:var(--white);font-size:15px;text-transform:uppercase}
+.cl-s{font-size:11.5px;color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
+.cl-note{margin-top:26px;font-size:12.5px;color:var(--white-faint)}
+@media(max-width:900px){.cl-grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+<div class="cl-in">
+<h2 class="section-title" id="clients-title"><span class="en">Our <em>Clients</em></span></h2>
+<p class="cl-sub">Companies, brands and institutions in Egypt and abroad that have been advised or represented by the Firm or its counsel.</p>
+<ul class="cl-grid"><li class="cl-t" data-logo="xiaomi"><span class="cl-n">Xiaomi Automotive</span><span class="cl-s">Dubai</span></li><li class="cl-t" data-logo="tesla-appliances"><span class="cl-n">Tesla Appliances</span><span class="cl-s">Serbia</span></li><li class="cl-t" data-logo="gotech"><span class="cl-n">GO TECH</span><span class="cl-s">Electrical appliances</span></li><li class="cl-t" data-logo="comtrade"><span class="cl-n">Comtrade Distribution</span></li><li class="cl-t" data-logo="felix"><span class="cl-n">FELIX Seit 1790</span></li><li class="cl-t" data-logo="carrera"><span class="cl-n">CARRERA</span></li><li class="cl-t" data-logo="blackline"><span class="cl-n">BLACKLINE</span></li><li class="cl-t" data-logo="luckin"><span class="cl-n">Luckin Coffee</span></li><li class="cl-t" data-logo="babyliss"><span class="cl-n">BaByliss</span></li><li class="cl-t" data-logo="taurus"><span class="cl-n">Taurus</span></li><li class="cl-t" data-logo="icc"><span class="cl-n">International Cement Company</span><span class="cl-s">Egypt</span></li><li class="cl-t" data-logo="sadco"><span class="cl-n">SADCO</span><span class="cl-s">Sadek Ghabbour group</span></li><li class="cl-t" data-logo="mena"><span class="cl-n">Mena Investments</span><span class="cl-s">Tourism development</span></li><li class="cl-t" data-logo="ram"><span class="cl-n">RAM Systems</span><span class="cl-s">Contracting</span></li><li class="cl-t" data-logo="zamalek"><span class="cl-n">Zamalek SC</span><span class="cl-s">Legal counsel 1998–2001</span></li><li class="cl-t" data-logo="egx"><span class="cl-n">Egyptian Express</span><span class="cl-s">For exchange</span></li></ul>
+<p class="cl-note">Client names are disclosed with due regard to professional confidentiality.</p>
+</div>
+<script>document.querySelectorAll('.cl-t[data-logo]').forEach(function(t){var i=new Image();i.alt=t.querySelector('.cl-n').textContent;i.onload=function(){t.insertBefore(i,t.firstChild);t.querySelector('.cl-n').style.display='none';};i.src='assets/media/clients/'+t.dataset.logo+'.png';});</script>
+</section>
+
 <!-- FAQ -->
 <section class="faq" id="faq" aria-labelledby="faq-title">
   <div class="faq-inner">
